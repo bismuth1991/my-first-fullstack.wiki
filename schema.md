@@ -1,0 +1,59 @@
+## `songs`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null
+`title`       | string        | not null, indexed 
+`album_id`    | integer       | indexed, foreign key
+`artist_id`   | integer       | indexed, foreign key
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+
+## `artists`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null 
+`name`        | string        | not null, indexed 
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+
+## `albums`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null
+`name`        | string        | not null, indexed 
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+ 
+## `tags`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null 
+`name`        | string        | not null, indexed 
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+
+## `taggings`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null 
+`song_id`     | integer       | foreign key, not null, indexed 
+`tag_id`      | integer       | foreign key, not null, indexed
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+
+## `playlists`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null
+`name`        | string        | not null, indexed 
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
+
+## `playlist_songs`
+column name   |   data type   |   details
+--------------|---------------|-----------------
+`id`          | integer       | primary key, not null 
+`play_list`   | integer       | foreign key, not null, indexed 
+`song_id`     | integer       | foreign key, not null, indexed
+`created_at`  | datetime      | not null
+`updated_at`  | datetime      | not null
