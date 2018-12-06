@@ -50,6 +50,7 @@ column name   |   data type   |   details
 `tag_id`      | integer       | foreign key, not null, indexed
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
++ index on `[:song_id, :tag_id], unique: true`
 
 ## `playlists`
 column name   |   data type   |   details
@@ -67,3 +68,4 @@ column name   |   data type   |   details
 `playlist_id` | integer       | foreign key, not null, indexed
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
++ index on `[:song_id, :playlist_id], unique: true`
