@@ -49,11 +49,11 @@ column name   |   data type   |   details
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
 
-## `playlist_songs`
+## `song_playlists`
 column name   |   data type   |   details
 --------------|---------------|-----------------
 `id`          | integer       | primary key, not null 
-`play_list`   | integer       | foreign key, not null, indexed 
-`song_id`     | integer       | foreign key, not null, indexed
+`song_id`     | integer       | foreign key, not null, indexed 
+`playlist_id` | integer       | foreign key, not null, indexed
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
