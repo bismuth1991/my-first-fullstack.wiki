@@ -1,3 +1,13 @@
+## `users`
+column name       |  data type  |       details
+------------------|-------------|-----------------
+`id`              | integer     | primary key, not null
+`email`           | string      | not null, unique, indexed 
+`password_digest` | string      | not null
+`session_token`   | string      | not null, unique, indexed
+`created_at`      | datetime    | not null
+`updated_at`      | datetime    | not null
+
 ## `songs`
 column name   |   data type   |   details
 --------------|---------------|-----------------
@@ -28,7 +38,7 @@ column name   |   data type   |   details
 column name   |   data type   |   details
 --------------|---------------|-----------------
 `id`          | integer       | primary key, not null 
-`name`        | string        | not null, indexed 
+`name`        | string        | not null, unique, indexed 
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
 
@@ -45,7 +55,7 @@ column name   |   data type   |   details
 column name   |   data type   |   details
 --------------|---------------|-----------------
 `id`          | integer       | primary key, not null
-`name`        | string        | not null, indexed 
+`name`        | string        | not null, unique, indexed 
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
 
