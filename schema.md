@@ -13,10 +13,12 @@ column name   |   data type   |   details
 --------------|---------------|-----------------
 `id`          | integer       | primary key, not null
 `title`       | string        | not null, indexed 
+`on_playlist  | boolean       | default: false, inclusion: { in: ["true", "false"] }
 `album_id`    | integer       | indexed, foreign key
 `artist_id`   | integer       | indexed, foreign key
 `created_at`  | datetime      | not null
 `updated_at`  | datetime      | not null
++ on_playlist `default: false, inclusion: { in: ["true", "false"] }`
 
 ## `artists`
 column name   |   data type   |   details
