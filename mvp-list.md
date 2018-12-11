@@ -1,5 +1,5 @@
 # ZingLite
-    Lite version of https://beta.mp3.zing.vn/
+    Lite version of [https://beta.mp3.zing.vn/](https://beta.mp3.zing.vn/)
 
 1. __Hosting on Heroku__ (1 days)
 2. __Account creation, login/logout, demo account__ (1 day)
