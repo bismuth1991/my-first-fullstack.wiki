@@ -1,6 +1,6 @@
 # ZingLite
 
-1. __Hosting on Heroku__
+1. __Hosting on Heroku__ (1 days)
 2. __Account creation, login/logout, demo account__ (1 day)
     + Users can sign up, sign in, and log out
     + Users can use a demo login to try the site
@@ -22,9 +22,9 @@
     + Adequate styling
     + Smooth, bug-free navigation
     + Adequate and appropriate seeds to demonstrate the feature
-6. __Tags__
+6. __Tags__ (2 days)
     + User can filter songs by tags
     + Adequate styling
     + Smooth, bug-free navigation
     + Adequate and appropriate seeds to demonstrate the feature
-7. __Production README__
+7. __Production README__ (1 days)
