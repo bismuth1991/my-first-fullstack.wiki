@@ -24,9 +24,9 @@
 ## User's page
 + `/user` 
   + ProfileComponent
-+ `/user/playlists/new` 
++ `/playlists/new` 
   + PlaylistForm
-+ `/user/playlists/:playlistId/edit` 
++ `/playlists/:playlistId/edit` 
   + PlaylistForm
-+ `/user/playlists/:playlistId` 
++ `/playlists/:playlistId` 
   + PlaylistShow
