@@ -79,15 +79,15 @@
   },
 
   ui: {
-    audioPlayer: {
-      currentlyPlayingSongId: 2,
-      songLists: [1, 2],
-    },
   },
 
   session: {
     currentUserId: 1,
     currentUserEmail: "bao@aa.io",
+    audioPlayer: {
+      currentlyPlayingSongId: 2,
+      songLists: [1, 2],
+    },
   },
 
   errors: {
