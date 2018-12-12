@@ -76,6 +76,12 @@
         playlistId: 1,
       },
     },
+
+    searchBar: {
+      songs: [],
+      artists: [],
+      albums: [],
+    },
   },
 
   ui: {
